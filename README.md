@@ -20,8 +20,8 @@ In time, there might even be a Bluesky bot tooting these updates when they're ma
 
 The RSS feed is available at:
 
-- https://raw.githubusercontent.com/benlk/engage-columbus-scrape-to-rss/refs/heads/trunk/feed.xml
-- https://benlk.github.io/engage-columbus-scrape-to-rss/feed.xml
+- https://github.com/benlk/columbus-city-bulletins-rss/blob/trunk/feed.xml
+- https://benlk.github.io/columbus-city-bulletins-rss/feed.xml
 
 RSS item fields:
 
