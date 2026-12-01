@@ -31,7 +31,7 @@
 		"build": [
 			"mkdir -p _site",
 			"php index.php > _site/index.html",
-			"cp feed.xml style.css _site/"
+			"cp feed.xml Feed-icon.svg style.css _site/"
 		],
 		"scrape": [
 			"php main.php"

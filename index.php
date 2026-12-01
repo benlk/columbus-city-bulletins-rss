@@ -26,7 +26,8 @@ $converter = new League\CommonMark\GithubFlavoredMarkdownConverter();
 	<header class="site-header">
 		<div class="site-header__inner">
 			<a class="site-name" href="./">Columbus City Bulletins RSS</a>
-			<a class="feed-link" href="feed.xml">Subscribe to RSS <span aria-hidden="true">&#8599;</span></a>
+			<a class="feed-link" href="https://github.com/benlk/columbus-govdelivery-rss">GitHub</a>
+			<a class="feed-link" href="feed.xml">Subscribe to RSS <span aria-hidden="true"><img class="inline" src="./Feed-icon.svg" alt="RSS Feed Icon"/></span></a>
 		</div>
 	</header>
 	<main class="content">
@@ -35,7 +36,6 @@ $converter = new League\CommonMark\GithubFlavoredMarkdownConverter();
 	<footer class="site-footer">
 		<p>Columbus City Bulletins RSS</p>
 		<p><a href="https://benlk.github.io/">More projects like this, from Ben Keith</a></p>
-
 	</footer>
 </body>
 </html>

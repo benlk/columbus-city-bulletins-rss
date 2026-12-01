@@ -2,7 +2,7 @@
 
 **[-> Subscribe to the feed <-](./feed.xml)**
 
-A weekly scraper for the [Columbus City Bulletins page](https://www.columbus.gov/Government/City-Council/City-Bulletins), which records bulletin links in [a CSV](./data/links.csv) and publishes an RSS feed with original links, and Wayback Machine links when possible.
+A weekly scraper for the [Columbus City Bulletins page](https://www.columbus.gov/Government/City-Council/City-Bulletins), which records bulletin links in [a CSV](https://github.com/benlk/columbus-govdelivery-rss/blob/trunk/feeds.csv) and publishes an RSS feed with original links, and Wayback Machine links when possible.
 
 Why does this exist? Because the Columbus City Bulletin is buried in a corner of the City website which no one will go to. The first step to making this easier for people to find is to make it available for their tools to find.
 
@@ -13,15 +13,15 @@ In time, there might even be a Bluesky bot tooting these updates when they're ma
 1. Fetch [the City Bulletins page](https://www.columbus.gov/Government/City-Council/Meeting-Schedules-Agendas/City-Bulletins) and read bulletin links within `div#main-content`.
 2. Extract and deduplicate city PDF URLs and record issue metadata in the CSV.
 3. Check up to 10 outstanding Wayback records. Record existing captures confirmed by the availability API and request new captures when Internet Archive credentials are configured.
-4. Generate [an RSS feed](./feed.xml) of items.
+4. Generate [an RSS feed](https://benlk.github.io/columbus-city-bulletins-rss/feed.xml) of items.
 5. If anything changed, the workflow commits and pushes the updated CSV and feed back to the repository.
 
 ## Feed
 
 The RSS feed is available at:
 
+- https://benlk.github.io/columbus-city-bulletins-rss/feed.xml &mdash; this one is served with `content-type:application/xml` if that matters to your feedreader.
 - https://github.com/benlk/columbus-city-bulletins-rss/blob/trunk/feed.xml
-- https://benlk.github.io/columbus-city-bulletins-rss/feed.xml
 
 RSS item fields:
 
